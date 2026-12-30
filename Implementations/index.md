@@ -6,7 +6,7 @@ weight: 20
 
 This section contains documentation for existing reference implementations of DroneCAN.
 
-* [PyDroneCAN](/Implementations/PyDroneCAN) - UAVCAN protocol stack and DSDL parser implemented in pure Python.
+* [PyDroneCAN](/Implementations/Pydronecan/) - UAVCAN protocol stack and DSDL parser implemented in pure Python.
 * [Libcanard](/Implementations/Libcanard) - minimal implementation in C suitable for deeply embedded systems and
 resource constrained applications.
 * [AP_Periph](/Implementations/AP_Periph) - A DroneCAN peripheral node toolkit

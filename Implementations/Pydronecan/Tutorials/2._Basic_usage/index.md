@@ -104,7 +104,7 @@ with closing(dronecan.driver.make_node('/dev/ttyACM0', bitrate=1000000)) as node
 
 ## Invoking callbacks from the node thread
 
-{% include lightbox.html url="/Implementations/PyDroneCAN/Tutorials/2._Basic_usage/gui_tool_node_info.png" title="Test node as seen from GUI Tool" thumbnail=true %}
+{% include lightbox.html url="/Implementations/Pydronecan/Tutorials/2._Basic_usage/gui_tool_node_info.png" title="Test node as seen from GUI Tool" thumbnail=true %}
 
 In order to keep the node running in the background while having the shell available for
 input, let's spawn a thread and dispatch it into the `spin()` method.
@@ -215,7 +215,7 @@ Using the type constructors:
 * `uavcan.protocol.param.GetSet.Request(name='foobar')`
 * `uavcan.protocol.param.GetSet.Response(value=uavcan.protocol.param.Value(integer_value=123))`
 
-{% include lightbox.html url="/Implementations/PyDroneCAN/Tutorials/2._Basic_usage/gui_tool_bus_monitor_publishing.png" title="Broadcasts as seen from GUI Tool" thumbnail=true %}
+{% include lightbox.html url="/Implementations/Pydronecan/Tutorials/2._Basic_usage/gui_tool_bus_monitor_publishing.png" title="Broadcasts as seen from GUI Tool" thumbnail=true %}
 
 Values that are not specified in the constructor are zero initialized by default.
 
@@ -258,7 +258,7 @@ node.request(uavcan.protocol.GetNodeInfo.Request(), 126, response_callback)
 
 ## Responding to services
 
-{% include lightbox.html url="/Implementations/PyDroneCAN/Tutorials/2._Basic_usage/gui_tool_restart.png" title="Sending restart requests from GUI Tool" thumbnail=true %}
+{% include lightbox.html url="/Implementations/Pydronecan/Tutorials/2._Basic_usage/gui_tool_restart.png" title="Sending restart requests from GUI Tool" thumbnail=true %}
 
 ```python
 def handle_node_restart_request(event):

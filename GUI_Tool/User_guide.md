@@ -61,7 +61,7 @@ The above layout defines the following custom data types:
 The application embeds an IPython console (running Python 3.4 or newer)
 that provides the user with access to the application's own DroneCAN node.
 
-As the application is built on [PyDroneCAN](/Implementations/PyDroneCAN),
+As the application is built on [PyDroneCAN](/Implementations/Pydronecan/),
 all features of the library are avaiable to the user via the interactive shell.
 
 The application exposes a few convenience functions and objects, which are listed at the top of the console

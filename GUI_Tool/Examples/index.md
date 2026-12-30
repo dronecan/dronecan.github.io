@@ -6,7 +6,7 @@
 This page collects some interesting or instructional use cases of the DroneCAN GUI Tool.
 
 Since the GUI Tool is built on top of PyDroneCAN,
-you should also [check out its examples](/Implementations/PyDroneCAN/Examples/) -
+you should also [check out its examples](/Implementations/Pydronecan/Examples/) -
 they are mostly compatible with the GUI Tool's embedded IPython console,
 although some minor modifications may be required.
 

@@ -40,4 +40,4 @@ In that case you won’t need to create a new node yourself in the script - just
 it is accessible from the interactive console.
 For details, please read the documentation of the DroneCAN GUI Tool.
 
-{% include lightbox.html url="/Implementations/PyDroneCAN/Examples/ESC_throttle_control/uavcan_gui_tool.png" title="DroneCAN GUI Tool running this example script" %}
+{% include lightbox.html url="/Implementations/Pydronecan/Examples/ESC_throttle_control/uavcan_gui_tool.png" title="DroneCAN GUI Tool running this example script" %}
